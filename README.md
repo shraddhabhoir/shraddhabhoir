@@ -14,6 +14,8 @@ I design AI solutions around real workflows, then lead delivery from opportunity
 
 **NexaTel** · An in-progress telecom AI agent project exploring local model orchestration, tool calling, and retrieval-augmented generation.
 
+**PIIGuard** · An enterprise data protection project in development. It is designed to classify sensitive information, mask it before files are shared with external AI tools, and restore original values afterward.
+
 **MSc in Machine Learning & AI · PMP · UAE**
 
 [Connect on LinkedIn](https://linkedin.com/in/shraddhabhoir/)
