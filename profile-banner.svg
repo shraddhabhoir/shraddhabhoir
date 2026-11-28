@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200">
+<title>Shraddha Bhoir | Enterprise AI &amp; Automation Architect</title>
+<defs><linearGradient id="bg"><stop stop-color="#151e24"/><stop offset="1" stop-color="#17343a"/></linearGradient></defs>
+<rect width="1000" height="200" rx="16" fill="url(#bg)"/>
+<rect x="42" y="43" width="4" height="114" rx="2" fill="#6edac8"/>
+<g fill="none" stroke="#70d9c7" stroke-width="2" opacity=".7" stroke-linejoin="round">
+<path d="M744 135h53l40-36h96M744 67h53l40 32m40 0 36-39h20m-56 39 36 39h20"/>
+<circle cx="744" cy="67" r="5"/><circle cx="744" cy="135" r="5"/><circle cx="933" cy="60" r="5"/><circle cx="933" cy="138" r="5"/>
+<rect x="826" y="88" width="22" height="22" rx="5" fill="#17343a"/>
+</g>
+<g font-family="system-ui, sans-serif">
+<text x="66" y="93" fill="#f2f8f8" font-size="49" font-weight="700">Shraddha Bhoir</text>
+<text x="68" y="137" fill="#91eadc" font-size="28" font-weight="500">Enterprise AI &amp; Automation Architect</text>
+</g>
+</svg>
