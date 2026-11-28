@@ -1,6 +1,6 @@
-![Shraddha Bhoir | Enterprise AI & Automation Architect](./profile-banner.svg)
+![Shraddha Bhoir | AI Value Architect | Enterprise AI & Automation Leader](./profile-banner.svg)
 
-I design enterprise AI solutions and lead delivery from opportunity assessment and architecture through rollout. My focus is agentic AI, retrieval-augmented generation (RAG), and choosing where AI, rules, or RPA fit the workflow.
+I build AI agents and lead enterprise AI and automation programs with measurable business outcomes. Over 20+ years at Presight, Accenture, and Wipro, I’ve worked across automation architecture, AI strategy, and enterprise transformation. I lead from opportunity discovery and ROI assessment through architecture, governance, and rollout.
 
 ## Current portfolio work
 
@@ -9,10 +9,11 @@ I design enterprise AI solutions and lead delivery from opportunity assessment a
 
 ## Selected experience
 
-- **Enterprise AI agents** · Built and deployed Copilot Studio agents in Microsoft Teams for internal workflows, including customer feedback and engineering knowledge.
-- **AI platform selection** · Evaluated 14 AI platforms and defined five enterprise use cases to guide the selection of an agentic AI platform.
-- **Automation leadership** · At Accenture, led regional automation delivery and exceeded a US$1.05M annual P&L savings target each year.
+- **Value realization** · Delivered AED 9M+ in enterprise automation savings.
+- **Enterprise AI delivery** · Built and deployed Copilot Studio agents in Microsoft Teams for workflows including customer feedback and engineering knowledge.
+- **AI platform selection** · Evaluated 14+ AI platforms and defined five use cases to guide selection of an enterprise agentic AI platform.
+- **AI CoE and governance** · Built Responsible AI policy, governance, and long-term roadmaps across six business functions.
 
 **MSc in Machine Learning & AI · PMP · UAE**
 
-[Connect on LinkedIn](https://linkedin.com/in/shraddhabhoir/)
+[Connect on LinkedIn](https://www.linkedin.com/in/shraddhabhoir/)
