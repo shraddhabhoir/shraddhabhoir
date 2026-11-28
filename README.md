@@ -1,16 +1,19 @@
-## Hi there 👋
+# Shraddha Bhoir
 
-<!--
-**shraddhabhoir/shraddhabhoir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Enterprise AI & Automation Architect | Agentic AI, RAG, and automation delivery**
 
-Here are some ideas to get you started:
+I design AI solutions around real workflows, then lead delivery from opportunity assessment and architecture through rollout. My focus is enterprise agents, knowledge retrieval, and choosing where AI, rules, or RPA fit the work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected experience
+
+- **Enterprise AI agents** · Built and deployed Copilot Studio agents in Microsoft Teams for internal workflows, including customer feedback and engineering knowledge.
+- **Architecture and platform selection** · Evaluated 14 AI platforms and defined five enterprise use cases to guide the selection of an agentic AI platform.
+- **Automation leadership** · At Accenture, led regional automation delivery and exceeded a US$1.05M annual P&L savings target each year.
+
+### Current portfolio work
+
+**NexaTel** · An in-progress telecom AI agent project exploring local model orchestration, tool calling, and retrieval-augmented generation.
+
+**MSc in Machine Learning & AI · PMP · UAE**
+
+[Connect on LinkedIn](https://linkedin.com/in/shraddhabhoir/)
